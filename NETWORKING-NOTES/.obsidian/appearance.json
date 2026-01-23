@@ -1,0 +1,9 @@
+{
+  "accentColor": "#2c875c",
+  "cssTheme": "Minimal",
+  "baseFontSize": 16,
+  "textFontFamily": "Sylfaen,Ebrima,Copperplate,Gabriola",
+  "interfaceFontFamily": "Arial Black,Charter,Javanese Text,Sitka",
+  "monospaceFontFamily": "Bodoni 72 Smallcaps,Arial Black",
+  "baseFontSizeAction": true
+}

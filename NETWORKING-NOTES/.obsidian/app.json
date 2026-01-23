@@ -1,0 +1,10 @@
+{
+  "promptDelete": false,
+  "trashOption": "none",
+  "showUnsupportedFiles": true,
+  "newFileLocation": "root",
+  "userIgnoreFilters": [
+    "Bash Commands/",
+    "Powershell Commands/"
+  ]
+}
