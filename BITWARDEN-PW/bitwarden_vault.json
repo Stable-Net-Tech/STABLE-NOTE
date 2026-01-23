@@ -1,0 +1,3910 @@
+{
+  "encrypted": false,
+  "folders": [
+    {
+      "id": "f7851041-17c9-4a6f-8fcb-b0350135ca71",
+      "name": "Ai-Cloud-AZURE"
+    },
+    {
+      "id": "b6fb05c8-fa87-4a78-9d37-b387011868ea",
+      "name": "BANK-INFO"
+    },
+    {
+      "id": "e657a12b-832a-47f0-9ce5-b0350136334f",
+      "name": "HEALTH AND FITNESS"
+    },
+    {
+      "id": "5e589d0a-60e5-42ac-b79f-afe20133aa1a",
+      "name": "MYWEBSTIE"
+    },
+    {
+      "id": "094f4c04-6c45-45b0-927d-b26900222231",
+      "name": "NETWORK"
+    },
+    {
+      "id": "6bb5b4ff-a4ea-41cc-9c2c-afe201338db6",
+      "name": "SOCIAL"
+    },
+    {
+      "id": "a0fab9d3-27cc-468e-9aff-b28c01246a4d",
+      "name": "SSH-KEYS"
+    },
+    {
+      "id": "56d0f1e4-ae9e-4da1-b498-b26200407fa4",
+      "name": "WORK"
+    }
+  ],
+  "items": [
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-12-03T00:34:38.366Z",
+          "password": "Samwiser83@6363"
+        }
+      ],
+      "revisionDate": "2025-12-03T00:34:39.346Z",
+      "creationDate": "2024-06-18T23:18:37.460Z",
+      "id": "b91f52eb-57f3-4a66-9ccb-b193018024ca",
+      "type": 1,
+      "reprompt": 0,
+      "name": ".pixelimgs_ftp",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://hpanel.hostinger.com/websites/pixelimgs.com/files/ftp-accounts?redirectLocation=side_menu"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "ftp.pixelimgs.com",
+        "password": "Codecode11@@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-05-14T10:52:04.536Z",
+      "creationDate": "2025-05-14T10:52:04.536Z",
+      "id": "dc4bcad7-72f4-4e09-97e4-b2dd00b31913",
+      "type": 1,
+      "reprompt": 0,
+      "name": "3.basecamp.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://3.basecamp.com/signup/account/new?plan=free_v1"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "TidyChores",
+        "password": "prominent-region-crafty-spud-fervor-nag",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-02-22T17:45:09.586Z",
+      "creationDate": "2024-04-15T02:33:51.100Z",
+      "id": "cd89b8c8-4a75-4250-9522-b153002a41c0",
+      "folderId": "6bb5b4ff-a4ea-41cc-9c2c-afe201338db6",
+      "type": 1,
+      "reprompt": 0,
+      "name": "23andme",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "addisaddis@@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-27T16:24:15.346Z",
+      "creationDate": "2025-04-27T16:24:15.346Z",
+      "id": "b95e6c34-ccef-4156-8e16-b2cc010e557e",
+      "type": 1,
+      "reprompt": 0,
+      "name": "100.66.184.126",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://100.66.184.126:3080/static/web-ui/controller/1/login?returnUrl=%2Fcontroller%2F1%2Fprojects"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin",
+        "password": "admin",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-03-12T12:36:07.760Z",
+      "creationDate": "2025-03-12T12:36:07.760Z",
+      "id": "e742c69b-d28d-44b0-a612-b29e00cfad59",
+      "type": 1,
+      "reprompt": 0,
+      "name": "100.109.213.34",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://100.109.213.34:8006/#v1:0:18:4:::::::"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "root",
+        "password": "codecode",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-03-12T13:16:36.556Z",
+      "creationDate": "2025-03-12T13:16:36.556Z",
+      "id": "0ee0ddf5-b052-4427-bb81-b29e00dacb98",
+      "type": 1,
+      "reprompt": 0,
+      "name": "100.109.213.34",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://100.109.213.34:8006/#v1:0:18:4:::::::"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "StableNode",
+        "password": "codecode",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-27T12:35:35.280Z",
+      "creationDate": "2025-04-27T12:35:35.280Z",
+      "id": "a6fcff75-c24b-40c5-ae7d-b2cc00cf874a",
+      "type": 1,
+      "reprompt": 0,
+      "name": "100.116.202.10",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://100.116.202.10/#!/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin",
+        "password": "eve",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-06-04T21:14:05.556Z",
+      "creationDate": "2025-06-04T21:14:05.556Z",
+      "id": "4c5c8d0f-1c44-413a-9f34-b2f2015df0a6",
+      "type": 1,
+      "reprompt": 0,
+      "name": "192.168.1.8",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://192.168.1.8:30004/install.html"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Stableguard",
+        "password": "PHZ6PNck0hnwkv",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-20T01:11:24.013Z",
+      "creationDate": "2025-09-20T01:11:24.013Z",
+      "id": "ea05b11f-a76d-4291-9ab4-b35e00139c55",
+      "type": 1,
+      "reprompt": 0,
+      "name": "192.168.1.12",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://192.168.1.12:8006/#v1:0:=lxc%2F1005:4:11::::8:=consolejs:9"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "StableNode",
+        "password": "codecode",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-24T00:58:58.886Z",
+      "creationDate": "2025-09-24T00:58:58.886Z",
+      "id": "45900d1a-0549-42f1-bccb-b36200103323",
+      "type": 1,
+      "reprompt": 0,
+      "name": "192.168.1.12",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://192.168.1.12:8006/#v1:0:=qemu%2F200:4:=jsconsole::::8::9"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "StableNode",
+        "password": "codecode",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-05T01:53:43.846Z",
+      "creationDate": "2025-09-05T01:53:43.846Z",
+      "id": "6c377881-661e-4401-a75e-b34f001f3cb3",
+      "type": 1,
+      "reprompt": 0,
+      "name": "192.168.1.36",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://192.168.1.36/#!/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin",
+        "password": "eve",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-03-13T15:15:15.350Z",
+      "creationDate": "2025-03-13T15:15:15.350Z",
+      "id": "9acff006-8c1c-437f-aef5-b29f00fb61ef",
+      "type": 1,
+      "reprompt": 0,
+      "name": "192.168.1.167",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://192.168.1.167:13378/audiobookshelf/config/users"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "code12354",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-03-13T15:12:36.320Z",
+      "creationDate": "2025-03-13T15:12:36.320Z",
+      "id": "ed59a3c4-795d-44c0-a76f-b29f00faa792",
+      "type": 1,
+      "reprompt": 0,
+      "name": "192.168.1.167",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://192.168.1.167:13378/audiobookshelf/login/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "root",
+        "password": "codecode",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-05-19T20:42:48.336Z",
+      "creationDate": "2025-03-13T15:33:16.613Z",
+      "id": "83d16723-1d1b-4d37-9e5b-b29f0100550a",
+      "type": 1,
+      "reprompt": 0,
+      "name": "192.168.1.168",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://192.168.1.168:5678/setup"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "f5f2aK6BuUAmTPc",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-26T22:46:35.953Z",
+      "creationDate": "2025-04-26T22:46:35.953Z",
+      "id": "abcc4956-71ec-4e9f-bf98-b2cb01775905",
+      "type": 1,
+      "reprompt": 0,
+      "name": "192.168.1.204",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://192.168.1.204:3080/static/web-ui/controller/1/login?returnUrl=%2Fcontroller%2F1%2Fprojects"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin",
+        "password": "admin",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-30T04:07:11.620Z",
+      "creationDate": "2025-04-30T04:07:11.620Z",
+      "id": "603a3e58-1705-47d3-bf43-b2cf0043e4ce",
+      "type": 1,
+      "reprompt": 0,
+      "name": "192.168.1.236",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://192.168.1.236:8080/dashboard/#/signup"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "k7e5R3EFO5KWVE",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-24T11:42:43.573Z",
+      "creationDate": "2025-09-24T11:42:43.573Z",
+      "id": "018b29b2-a597-4486-804d-b36200c10272",
+      "type": 1,
+      "reprompt": 0,
+      "name": "192.168.1.238",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://192.168.1.238:3000/en/user/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin",
+        "password": "adminadmin",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-20T01:10:18.496Z",
+      "creationDate": "2025-09-13T22:19:17.340Z",
+      "id": "266f6833-a4b9-4553-959e-b357016fd8c5",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "192.168.1.251",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://192.168.1.251:81/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "codecode",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-09T13:36:01.296Z",
+      "creationDate": "2025-04-09T13:36:01.296Z",
+      "id": "676313cb-e92f-4b78-a474-b2ba00e02087",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "192.168.2.1",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://192.168.2.1/Wireless_Basic.asp"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Stablelink",
+        "password": "secular-earlobe-glare",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-12-07T20:30:00.786Z",
+          "password": "UmeSB2jNpKSVrlnEuqF0"
+        }
+      ],
+      "revisionDate": "2025-12-07T20:30:01.913Z",
+      "creationDate": "2025-12-07T20:23:55.956Z",
+      "id": "6b5c0180-93f3-4145-ba68-b3ac015029c6",
+      "type": 1,
+      "reprompt": 0,
+      "name": "194.163.165.110",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://194.163.165.110:8443/site/sambezaan.blog/database/new"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan",
+        "password": "FcOOIhgnw2Lc420nvzC6",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-04T13:22:04.633Z",
+      "creationDate": "2025-04-04T13:22:04.633Z",
+      "id": "e20df2df-991a-4089-9dbf-b2b500dc4c10",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Abovebook",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "abundance@above.im",
+        "password": "samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2023-09-05T21:51:58.263Z",
+      "creationDate": "2023-09-05T21:51:58.263Z",
+      "id": "05d3589b-e9c6-472e-a9a4-b074016858a8",
+      "type": 1,
+      "reprompt": 0,
+      "name": "account.bcbstx.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://account.bcbstx.com/login/?goto=https%3A%2F%2Fcim.bcbstx.com%3A443%2Fam%2Foauth2%2Fmembers%2Fauthorize%3Fclient_id%3Doauth_paymentportal_public_APP00046929%26code_challenge%3DmCxl6MtNMgRjetwdc9qhaYicJJsWnC_5FhUp7QSywvo%26code_challenge_method%3DS256%26locale%3DTX%26nonce%3DX%252Bl93LOxLVdN1XQQlGUG9g%253D%253D%26redirect_uri%3Dhttps%3A%2F%2Fpaymentportal.bcbstx.com%2Foauth%2Freturn%26response_type%3Dcode%26scope%3Dopenid%2520profile%26service%3Dhcsc-members-mma-mfa%26state%3DlAtt22dg0cpPZ0ZtLmfXXre9RYNAaDjKtn0xFQ%253D%253D&realm=/members&service=hcsc-members-mma-mfa"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Misarojo21",
+        "password": "Mlight4u@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2023-11-28T00:17:09.193Z",
+      "creationDate": "2023-11-28T00:17:09.193Z",
+      "id": "e31f66a9-5126-4b79-9487-b0c80004b618",
+      "type": 1,
+      "reprompt": 0,
+      "name": "account.live.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://account.live.com/names/Manage"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "isak12th@hotmail.com",
+        "password": "Lucilu1976",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-11-09T16:15:27.633Z",
+      "creationDate": "2024-11-09T16:15:27.633Z",
+      "id": "cb8318e8-ef7d-4736-a830-b223010beb14",
+      "type": 1,
+      "reprompt": 0,
+      "name": "account.proton.me",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://account.proton.me/mail"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "?+4S;Z.LXV&Vs?P",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-27T16:46:31.866Z",
+      "creationDate": "2025-04-27T16:46:31.866Z",
+      "id": "c1a1feb2-198c-4082-bd1e-b2cc011473ba",
+      "type": 1,
+      "reprompt": 0,
+      "name": "accounts.google.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://accounts.google.com/v3/signin/identifier?checkedDomains=youtube&continue=https%3A%2F%2Faccounts.google.com%2FManageAccount%3Fnc%3D1&flowName=GlifWebSignIn&hl=en&ifkv=ASKV5MhgMtVW4QuC00LB4UFtN085uIjHA6hbufGKvypXqbt9WuNB1hB3H3xa-RZfiZhFuuC_W-Fn&pstMsg=1&ddm=1&flowEntry=AccountChooser"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "Samwiser83",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-06-25T21:31:56.983Z",
+      "creationDate": "2025-06-25T21:31:56.983Z",
+      "id": "a799557a-a2f0-479d-b6e9-b3070162d854",
+      "type": 1,
+      "reprompt": 0,
+      "name": "ace.gouspack.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://ace.gouspack.com/SignUp?IC=U2FsdGVkX1%2BCjoE%2FbiHKKZmNT3aFw2IgMU%2FBvfdPILY%3D"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "8326772352",
+        "password": "cache-provoking-factoid",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-06-25T21:33:18.163Z",
+      "creationDate": "2025-06-25T21:33:18.163Z",
+      "id": "96606f91-5d44-4d3a-87ae-b3070163375b",
+      "type": 1,
+      "reprompt": 0,
+      "name": "ace.gouspack.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://ace.gouspack.com/SignUp?IC=U2FsdGVkX1%2BCjoE%2FbiHKKZmNT3aFw2IgMU%2FBvfdPILY%3D"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "8326772352",
+        "password": "Cache-provoking-factoid86",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-01-29T17:08:43.193Z",
+      "creationDate": "2025-01-29T17:08:43.193Z",
+      "id": "3e6f4e22-8db6-43dd-a354-b274011a8be0",
+      "type": 1,
+      "reprompt": 0,
+      "name": "admin.google.com - Clone",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://admin.google.com/ac/users?hl=en"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Sam-Bezaan@afrochat.tech",
+        "password": "imperfect-elastic-unless",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-11-28T20:31:40.080Z",
+      "creationDate": "2025-11-28T20:28:29.760Z",
+      "id": "23b63153-b7cd-4112-922b-b3a301516aa3",
+      "folderId": "5e589d0a-60e5-42ac-b79f-afe20133aa1a",
+      "type": 1,
+      "reprompt": 0,
+      "name": "afrochat.site",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://chocolate-chimpanzee-406451.hostingersite.com/wp-admin/admin.php?page=hostinger"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "Samwiser83@6363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-05-18T01:05:19.223Z",
+      "creationDate": "2024-05-18T01:05:19.223Z",
+      "id": "fcdfd6f9-c229-4307-9d9d-b1740011f0d7",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Ali express ",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "Samwiser63@gmail.com",
+        "password": "OKWZTMjOpHoE4fCKkWUA",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-01-17T08:06:25.801Z",
+          "password": "Crazed-bacon12@12"
+        }
+      ],
+      "revisionDate": "2025-01-17T21:23:28.780Z",
+      "creationDate": "2025-01-16T18:07:50.066Z",
+      "id": "daf626c8-a666-407b-ab90-b267012ac85e",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Alibaba.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "code-dev-coder.proton.me",
+        "password": "31ppdjwZ1xJ6Jk",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-05-19T21:51:57.933Z",
+      "creationDate": "2025-05-19T21:51:57.933Z",
+      "id": "acd5debd-cfe0-406f-a412-b2e201685797",
+      "type": 1,
+      "reprompt": 0,
+      "name": "api-dashboard.search.brave.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://api-dashboard.search.brave.com/register"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "samwiser63@gmail.com",
+        "password": "jn!rJg?B7ie9bRJ",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-11-17T16:21:36.826Z",
+      "creationDate": "2024-11-17T16:21:36.826Z",
+      "id": "5232cd14-cebb-4cec-aa9c-b22b010d9bbb",
+      "type": 1,
+      "reprompt": 0,
+      "name": "app.clickup.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://app.clickup.com/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "2EV+(qd^b,SNzC:",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-11-13T18:20:51.860Z",
+      "creationDate": "2025-11-13T18:20:51.860Z",
+      "id": "01a4824b-736d-4b60-b660-b394012e5c89",
+      "type": 1,
+      "reprompt": 0,
+      "name": "betterhelp.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.betterhelp.com/get-started/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "unfixed-prowess-viral",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-17T13:12:45.676Z",
+      "creationDate": "2025-04-17T13:12:45.676Z",
+      "id": "08b736d3-bc34-4fe5-9a40-b2c200d9bd0a",
+      "folderId": "a0fab9d3-27cc-468e-9aff-b28c01246a4d",
+      "type": 1,
+      "reprompt": 0,
+      "name": "boson.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.boson.com/Account/Default.aspx?ReturnUrl=https%3a%2f%2fwww.boson.com%2fdefault.aspx"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "Samwiser8363@#$",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2023-09-19T14:31:08.723Z",
+      "creationDate": "2023-09-19T14:31:08.723Z",
+      "id": "84027393-d489-4502-be4f-b08200ef44ac",
+      "type": 1,
+      "reprompt": 0,
+      "name": "career4.successfactors.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://career4.successfactors.com/career?company=harrismetr&site=&lang=en_US&requestParams=76RcE%2bLEQpxFJsOhmIv2R4zwc8x42m1Q3UpCQRCe1EP%2bUUnQXa8gpmRKFxWBJRQFYjddnMbj5FlZ%0a9xxnxzSCnqgeInqCuuwFooveodWCNFqYHebbmfm%2bbx8%2bwbMMhT7eYHEkSheP0YanGHvLb0%2fPG1cv%0aSUg0IKsj7DYwkIibkJGQyYaR7k7ivX2Ynvw47e41FzmBPGpiOWRCoe6IYf3yZLZdo%2bkVW8LK9HYf%0aXy%2fePzbvjhIAk9iNLQmkhEfkklVCoyHcQ%2fIbB4F0oBUZaXbn8XQ%2f6tjymDoChQCZiH2H%2bExDXy00%0apqrbOzWBnI0ChfogjvXt%2fLN3jdo64pybPlcxaWUW%2bL0zCZ0fWAkiZtIoKjL%2bopRctVzfqtUr1Uqp%0a5BqVbRohNqjblvg%2fruUgGsRofnUkBLIhMis7IOE%2fRebHnrHzu1anbtG5UcFMkzM6%2feEFOjJ%2buzX5%0aAq%2fBigg%3d&login_ns=register&career_ns=job%5fapplication&career_job_req_id=6578&jobPipeline=Other&clientId=jobs2web&_s.crb=fO%2bnfibn9KOXSeN2nJ3XCp878wPmxjfe%2b9TyIiAh7Rs%3d"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Sambezaan@gmail.com",
+        "password": "Samwiser8383",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-01-18T02:52:27.596Z",
+      "creationDate": "2025-01-18T02:52:27.596Z",
+      "id": "9d7950be-518e-4073-8fbd-b269002f5e17",
+      "type": 1,
+      "reprompt": 0,
+      "name": "choresworks.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://choresworks.com/wp-login.php"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "samwiser63",
+        "password": "Q!e%YElx#DGZxH79K$5JN2*e",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-08-27T00:15:32.750Z",
+      "creationDate": "2025-08-27T00:15:32.750Z",
+      "id": "15c27faa-355d-4eb6-991a-b34600044512",
+      "type": 1,
+      "reprompt": 0,
+      "name": "clinic.lemonaidhealth.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://clinic.lemonaidhealth.com/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Misarojo21@gmail.com",
+        "password": "addisaddis@@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2023-09-27T19:53:00.316Z",
+      "creationDate": "2023-09-27T19:53:00.316Z",
+      "id": "140a1a40-b937-4b94-b8eb-b08a0147ab8e",
+      "type": 1,
+      "reprompt": 0,
+      "name": "com.google.android.apps.chromecast.app",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "Lucien",
+        "password": "Lu125412",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-31T13:40:10.203Z",
+      "creationDate": "2025-12-31T13:40:10.203Z",
+      "id": "55fe77c5-765c-4230-87ba-b3c400e14438",
+      "type": 1,
+      "reprompt": 0,
+      "name": "com.instagram.android",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "androidapp://com.instagram.android"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "bodymindact",
+        "password": "5c0e96a137d738f033aa35aa348a717a",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2023-12-16T21:28:17.708Z",
+          "password": "ROJOMISA4321@"
+        }
+      ],
+      "revisionDate": "2023-12-16T21:28:18.416Z",
+      "creationDate": "2023-12-16T21:24:14.443Z",
+      "id": "2c5612c6-6c11-41fe-b87a-b0da0160ba35",
+      "type": 1,
+      "reprompt": 0,
+      "name": "com.roadie.drive.android.app",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "androidapp://com.roadie.drive.android.app"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Misarojo21@gmail.com",
+        "password": "ROJOMISA4321@a",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-04T13:26:16.990Z",
+      "creationDate": "2025-04-04T13:26:16.990Z",
+      "id": "72008d51-6331-45ce-84f6-b2b500dd73cb",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Conban",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "abundance@above.im",
+        "password": "Samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2023-09-05T00:43:08.580Z",
+      "creationDate": "2023-09-05T00:43:08.580Z",
+      "id": "9c186e5f-e3be-411a-80fd-b074000bda11",
+      "type": 1,
+      "reprompt": 0,
+      "name": "coursera.org",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.coursera.org/?authMode=login&utm_campaign=certificate.welcome.child~L8zv1y16EeiOGQoLfyCjcg~certificate.welcome.child~L8zv1y16EeiOGQoLfyCjcg&utm_medium=email&utm_source=other"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "Samwiser83",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-05-05T11:29:01.563Z",
+      "creationDate": "2025-05-05T11:29:01.563Z",
+      "id": "d62a6caa-12b1-449a-91aa-b2d400bd3f26",
+      "type": 1,
+      "reprompt": 0,
+      "name": "cvwizard.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.cvwizard.com/app/home?sr=2&email=samwiser63%40gmail.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "samwiser63@gmail.com",
+        "password": "6tH7RPtc8a",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-01-16T02:22:30.869Z",
+          "password": "cape-revenge-distaste"
+        }
+      ],
+      "revisionDate": "2025-01-16T02:22:31.036Z",
+      "creationDate": "2024-11-09T16:39:51.470Z",
+      "id": "47bc79f0-b8a3-475c-a73e-b22301129e83",
+      "type": 1,
+      "reprompt": 0,
+      "name": "dash.cloudflare.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://dash.cloudflare.com/profile"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "Samwiser83@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-02-23T21:59:38.178Z",
+          "password": "Samwiser8383"
+        }
+      ],
+      "revisionDate": "2025-02-23T21:59:38.576Z",
+      "creationDate": "2025-02-23T21:58:10.206Z",
+      "id": "67219085-443c-42e8-b70a-b28d016a0bd9",
+      "type": 1,
+      "reprompt": 0,
+      "name": "discord.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://discord.com/channels/@me"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "arguable-survive-veggie",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-06T01:29:46.386Z",
+      "creationDate": "2025-12-06T01:29:38.976Z",
+      "id": "bb79dd5c-b8ef-4e4a-b892-b3ab00189f7f",
+      "type": 1,
+      "reprompt": 0,
+      "name": "dropbox.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.dropbox.com/login"
+          }
+        ],
+        "fido2Credentials": [
+          {
+            "credentialId": "f2c98e42-87e4-49b5-9039-a0d52ef239a6",
+            "keyType": "public-key",
+            "keyAlgorithm": "ECDSA",
+            "keyCurve": "P-256",
+            "keyValue": "MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgR9v4xvNoxiM0cj1AntrsfRUJ8DP5Xr6rOUup2298p3WhRANCAARek5JOwrQDl-SBWx363_7deE614p-0D3Njlu7aR2uIurz5LJpyVl_p2221qR0QRBYI9YaOFCUZJ85Diujxj4Dr",
+            "rpId": "www.dropbox.com",
+            "userHandle": "ZGJpZDpBQURxYkd6S0tORmlsT2dBMjJBTDdkUEtmeFVxWDBTNHBVTQ",
+            "userName": "code-dev-coder@proton.me",
+            "counter": "0",
+            "rpName": "Dropbox",
+            "userDisplayName": "Stable drop",
+            "discoverable": "true",
+            "creationDate": "2025-12-06T01:29:46.207Z"
+          }
+        ],
+        "username": "code-dev-coder@proton.me",
+        "password": "diary-catacomb-lazy63@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-12-05T17:06:19.987Z",
+          "password": "mlight4u"
+        }
+      ],
+      "revisionDate": "2025-12-05T17:07:38.983Z",
+      "creationDate": "2024-06-25T22:58:26.940Z",
+      "id": "d13696ea-2ca6-4861-89a5-b19a017a9a35",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "dropbox.com",
+      "notes": "diary-catacomb-lazy",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.dropbox.com/scl/fi/kh0kqnkql954k3dd3x8d6/IPvZero-Packet-Tracer1.pkt?rlkey=tco0oohcir4xdka2tqntr55j4&e=1&dl=0"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "samwiser63@gmail.com",
+        "password": "diary-catacomb-lazy63@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-01-13T05:07:50.469Z",
+          "password": "Pabo932182"
+        }
+      ],
+      "revisionDate": "2025-01-13T05:07:50.846Z",
+      "creationDate": "2025-01-13T05:04:00.746Z",
+      "id": "1cff5c1f-4de5-45cd-9e03-b26400537fe0",
+      "type": 1,
+      "reprompt": 0,
+      "name": "entra.microsoft.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://entra.microsoft.com/#view/Microsoft_AAD_UsersAndTenants/CreateUser.ReactView"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin@chorewoks.onmicrosoft.com",
+        "password": "O00RW0SSEc3QsV",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-11-18T18:08:12.556Z",
+      "creationDate": "2025-11-18T18:08:12.556Z",
+      "id": "77a47a67-59c7-4d4f-9bff-b399012ae2ba",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "EVE-NG",
+      "notes": "http://194.163.165.110:8080/#!/main",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "admin",
+        "password": "code@code",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-11-20T16:48:58.431Z",
+          "password": "sly-civic-voice"
+        }
+      ],
+      "revisionDate": "2025-12-03T16:39:18.890Z",
+      "creationDate": "2025-11-19T18:07:27.560Z",
+      "id": "d75153f9-bacc-46ee-a8c7-b39a012aadff",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "EVE-NG",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://194.163.165.110:9443/#!/init/admin"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin",
+        "password": "code@code",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-01-05T02:24:56.326Z",
+      "creationDate": "2026-01-05T02:24:56.326Z",
+      "id": "a0cc5734-a0fa-42b2-9838-b3c90027cf03",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "eve-ng",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://194.163.165.110/#!/usermgmt"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin2",
+        "password": "code@code",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-04T13:25:08.246Z",
+      "creationDate": "2025-04-04T13:25:08.246Z",
+      "id": "cc917305-217e-4c1e-a223-b2b500dd233d",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Evolution",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "abundance@above.im",
+        "password": "obnoxious.crawling.yearling.perjurer23",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2023-09-24T19:32:28.353Z",
+      "creationDate": "2023-09-24T19:32:28.353Z",
+      "id": "8f137c4a-6148-40e2-a977-b087014207e2",
+      "type": 1,
+      "reprompt": 0,
+      "name": "fing.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://app.fing.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Misarojo21@gmail.com",
+        "password": "Samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-05-20T19:23:37.260Z",
+      "creationDate": "2025-05-20T19:23:37.260Z",
+      "id": "bd57eef5-f7a9-4fdc-a78c-b2e3013f992c",
+      "type": 1,
+      "reprompt": 0,
+      "name": "firststudent.wd1.myworkdayjobs.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://firststudent.wd1.myworkdayjobs.com/en-US/firststudent/job/HOUSTON-TX/School-Bus-Driver_JR6970-1/apply/autofillWithResume?q=&loc=Houston&radius=10&unitRadio=Miles&spage=1"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "samwiser63@gmail.com",
+        "password": "Ar3hqqgUH9S_FTh",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-02-06T21:05:40.726Z",
+      "creationDate": "2025-02-06T21:05:40.726Z",
+      "id": "84480b7b-08e9-4a46-ab20-b27c015ba10c",
+      "folderId": "f7851041-17c9-4a6f-8fcb-b0350135ca71",
+      "type": 1,
+      "reprompt": 0,
+      "name": "freedns.afraid.org",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://freedns.afraid.org/zc.php?from=L21lbnUv"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "stablelink",
+        "password": "DEA619Wg1d74ut",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-04T13:23:32.236Z",
+      "creationDate": "2025-04-04T13:23:32.236Z",
+      "id": "ae78cef0-fa25-4cdd-96c6-b2b500dcb2ba",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Gijam",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "abundance@chat.above.im",
+        "password": "elusive.civic.reason.skewed",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2024-11-09T16:26:11.885Z",
+          "password": "scary-antics-during"
+        }
+      ],
+      "revisionDate": "2024-11-09T16:26:12.056Z",
+      "creationDate": "2024-11-09T16:22:31.370Z",
+      "id": "8b825735-a0af-4fd2-a605-b223010ddba5",
+      "type": 1,
+      "reprompt": 0,
+      "name": "github.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://github.com/settings/emails"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "pavilion-crazed-bacon",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-02T16:17:26.883Z",
+      "creationDate": "2025-12-02T16:17:26.883Z",
+      "id": "ec9321b7-88e6-4c3c-b0be-b3a7010c76d6",
+      "type": 1,
+      "reprompt": 0,
+      "name": "github.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://github.com/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Sam-Bezaan",
+        "password": "pavilion-crazed-bacon",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-06-27T02:32:27.370Z",
+      "creationDate": "2024-06-27T02:32:27.370Z",
+      "id": "8c2bdd19-4b08-4384-9e94-b19c0029df94",
+      "type": 1,
+      "reprompt": 0,
+      "name": "glassdoor.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.glassdoor.com/Community/index.htm"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "mynecessarygoals@outlook.com",
+        "password": "Lucilu1976",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-12-06T14:55:28.353Z",
+      "creationDate": "2024-12-06T14:55:28.353Z",
+      "id": "377a8345-cef2-4631-982e-b23e00f5f2ec",
+      "type": 1,
+      "reprompt": 0,
+      "name": "gns3.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://gns3.com/account/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "Samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2023-12-23T01:52:55.883Z",
+          "password": "Misarojo21"
+        }
+      ],
+      "revisionDate": "2024-05-15T17:53:50.580Z",
+      "creationDate": "2023-12-23T01:52:27.176Z",
+      "id": "041b8a10-0b76-4c9b-8477-b0e1001ee2da",
+      "type": 1,
+      "reprompt": 0,
+      "name": "googlecerts.biginterview.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://googlecerts.biginterview.com/register"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "misarojo21",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2023-07-29T20:46:21.356Z",
+      "creationDate": "2023-07-29T20:46:21.356Z",
+      "id": "5f615908-00e6-4085-b6c1-b04e015652b4",
+      "type": 1,
+      "reprompt": 0,
+      "name": "halan.sdp.sirsi.net",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://halan.sdp.sirsi.net/client/en_US/hou/search/patronlogin/https:$002f$002fhalan.sdp.sirsi.net$002fclient$002fen_US$002fhou$002fsearch$002faccount$003f/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "77422006347950",
+        "password": "1983",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-02-22T20:25:30.450Z",
+      "creationDate": "2025-02-22T20:25:30.450Z",
+      "id": "d9a6dedd-8242-4aa4-a39f-b28c01509881",
+      "type": 1,
+      "reprompt": 0,
+      "name": "halan.sdp.sirsi.net",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://halan.sdp.sirsi.net/client/en_US/hou/search/detailnonmodal?qu=the+trading+game&d=ent%3A%2F%2FSD_ILS%2F0%2FSD_ILS%3A2277119%7EILS%7E0&dt=list&rt=false%7C%7C%7CTITLE%7C%7C%7CTitle&ps=1000&utm_source=libraryextension.com&utm_content=hold_button&utm_medium=onpage_catalog_view"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "77422006838294",
+        "password": "1983",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-25T03:25:17.850Z",
+      "creationDate": "2025-12-25T03:25:17.850Z",
+      "id": "0345996f-467c-49d8-aac4-b3be003862fd",
+      "type": 1,
+      "reprompt": 0,
+      "name": "hccsaweb.hccs.edu",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://hccsaweb.hccs.edu:8080/psp/csprd/?&cmd=login&errorCode=105&languageCd=ENG"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "W213023937",
+        "password": "Mlight4u@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-01-18T03:09:27.186Z",
+      "creationDate": "2025-01-11T02:35:47.780Z",
+      "id": "a0901f61-698d-4e83-8d9e-b262002aca6e",
+      "type": 1,
+      "reprompt": 0,
+      "name": "help.clickup.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://help.clickup.com/hc/en-us?brand_id=1500002181421&email=code-dev-coder@proton.me&kind=info&message=You+have+been+signed+out.&return_to=https://help.clickup.com/hc/en-us"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "2EV+(qd^b,SNzC:",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-03-03T03:24:01.743Z",
+      "creationDate": "2025-03-03T03:24:01.743Z",
+      "id": "f7d3d9a0-5a29-4a9b-937e-b295003809cc",
+      "folderId": "a0fab9d3-27cc-468e-9aff-b28c01246a4d",
+      "type": 1,
+      "reprompt": 0,
+      "name": "home76.odoo.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://home76.odoo.com/web/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "slightly-spleen-shaky",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-27T22:21:51.280Z",
+      "creationDate": "2025-09-27T22:21:51.280Z",
+      "id": "f8365df8-3ee1-403a-b391-b36501708d2b",
+      "type": 1,
+      "reprompt": 0,
+      "name": "hoopladigital.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.hoopladigital.com/register?page=REGISTRATION_ACCOUNT_INFO"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-01-18T02:36:47.850Z",
+      "creationDate": "2025-01-18T02:36:47.850Z",
+      "id": "1a64eb36-dbbc-414a-8a0e-b269002b10d4",
+      "type": 1,
+      "reprompt": 0,
+      "name": "hpanel.hostinger.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://hpanel.hostinger.com/websites/choresworks.com/files/ftp-accounts?redirectLocation=side_menu"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "chorworks",
+        "password": "Samwiser83@6363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-01-18T00:38:44.826Z",
+      "creationDate": "2025-01-18T00:38:44.826Z",
+      "id": "41f31680-7ca5-4a94-b9fd-b269000aa468",
+      "type": 1,
+      "reprompt": 0,
+      "name": "hpanel.hostinger.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://hpanel.hostinger.com/profile/personal-information?amplitudeLocation=profile_dropdown"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "cabdriver-abrasion-undertone",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-06-18T22:59:55.556Z",
+      "creationDate": "2024-06-18T22:54:33.276Z",
+      "id": "a26bc463-f58e-4160-943f-b19301798862",
+      "type": 1,
+      "reprompt": 0,
+      "name": "hpanel.hostinger.com",
+      "notes": "ftp://31.170.160.202",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://hpanel.hostinger.com/websites/pixelimgs.com/files/ftp-accounts?redirectLocation=side_menu"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "u768065283",
+        "password": "Samwiser83@63",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-27T22:23:41.656Z",
+      "creationDate": "2025-09-27T22:23:41.656Z",
+      "id": "88e7e9f8-8e6f-4a36-85f0-b36501710e84",
+      "type": 1,
+      "reprompt": 0,
+      "name": "hpltx.boundless.baker-taylor.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://hpltx.boundless.baker-taylor.com/ng/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "77422006347950",
+        "password": "1983",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2024-06-14T05:28:53.310Z",
+          "password": "bSSwnb4Toy3yRS"
+        },
+        {
+          "lastUsedDate": "2024-06-14T05:26:13.934Z",
+          "password": "Lucilu1976"
+        }
+      ],
+      "revisionDate": "2024-06-14T05:28:53.420Z",
+      "creationDate": "2023-11-14T03:12:05.523Z",
+      "id": "052c94b4-30bb-4081-9250-b0ba0034c2df",
+      "folderId": "f7851041-17c9-4a6f-8fcb-b0350135ca71",
+      "type": 1,
+      "reprompt": 0,
+      "name": "https://www.creditonebank.com/",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "Samweb",
+        "password": "Lucilu1976!@#",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-05-18T15:35:42.300Z",
+      "creationDate": "2024-11-13T13:27:20.963Z",
+      "id": "68a342e2-a296-493f-be05-b22700ddbec2",
+      "type": 1,
+      "reprompt": 0,
+      "name": "huggingface.co",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://huggingface.co/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "Samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-01-17T08:26:14.352Z",
+          "password": "untrained-grunt-darkroom"
+        }
+      ],
+      "revisionDate": "2025-01-17T21:43:17.223Z",
+      "creationDate": "2025-01-17T21:42:01.940Z",
+      "id": "c8166cab-1b26-48bd-926c-b26801659d29",
+      "type": 1,
+      "reprompt": 0,
+      "name": "innovista.epicmychart.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://innovista.epicmychart.com/inv/Authentication/PasswordReset"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": " SAMBEZAAN@GMAIL.COM",
+        "password": "UXdDMUJuUzIxcGdFaWI=",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-06-06T22:08:47.623Z",
+      "creationDate": "2025-06-06T22:08:47.623Z",
+      "id": "4c25779d-664f-433e-916f-b2f4016cf6d2",
+      "type": 1,
+      "reprompt": 0,
+      "name": "instagram.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.instagram.com/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "Samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-05-13T23:09:49.713Z",
+      "creationDate": "2025-05-13T23:09:49.713Z",
+      "id": "00bae6f0-26e3-4afd-9068-b2dc017dba55",
+      "type": 1,
+      "reprompt": 0,
+      "name": "itexams.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.itexams.com/accounts/login/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "samwiser63",
+        "password": "samwiser63@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-27T17:24:55.646Z",
+      "creationDate": "2025-09-27T17:24:55.646Z",
+      "id": "7e7ae4f6-ea57-45c8-9985-b365011eff79",
+      "type": 1,
+      "reprompt": 0,
+      "name": "kanopy.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.kanopy.com/en/houstontx/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "Samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-01-29T19:49:07.760Z",
+      "creationDate": "2025-01-29T19:49:07.760Z",
+      "id": "dcf661dd-9d83-4a42-ae22-b27401469aaa",
+      "type": 1,
+      "reprompt": 0,
+      "name": "keypass-bw-backup",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "bitwarden-backup-one",
+        "password": "r7iUDyh5pnJIJowzNA63",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-02-05T17:13:04.823Z",
+      "creationDate": "2025-02-05T17:09:48.603Z",
+      "id": "173e1c88-bb00-4016-b42a-b27b011ad887",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Kleoparta",
+      "notes": "code-dev-coder@proton.me\n\nKey pair created successfully.\nFingerprint: 20ED88A755323571A986DCAFE77351288BF5F223",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "chrome://password-manager/passwords/bitwarden.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Stablelink",
+        "password": "passenger-slicer-safari",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-02-10T20:46:26.916Z",
+      "creationDate": "2024-02-10T20:46:26.916Z",
+      "id": "7ce57748-1d2a-4b89-bcda-b112015658ee",
+      "type": 1,
+      "reprompt": 0,
+      "name": "learn.edume.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://learn.edume.com/g/6033?entryType=login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "reach@pixelimg.com",
+        "password": "Samwiser8363@@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-02-23T17:58:11.741Z",
+          "password": "Mlight4u"
+        }
+      ],
+      "revisionDate": "2025-02-23T17:59:31.303Z",
+      "creationDate": "2024-11-13T13:30:36.006Z",
+      "id": "6baf594b-36aa-4644-bf0c-b22700dea353",
+      "type": 1,
+      "reprompt": 0,
+      "name": "linkedin.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.linkedin.com/in/samuelbezabih"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "unpeeled-outage-bristle",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-02-23T17:21:08.050Z",
+      "creationDate": "2025-02-04T23:20:50.463Z",
+      "id": "f1f2bdcf-b3ad-44d6-a3a9-b27a0180c0a6",
+      "type": 1,
+      "reprompt": 0,
+      "name": "localhost",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://localhost:3000/auth"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "Samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-26T02:00:52.240Z",
+      "creationDate": "2025-04-26T02:00:52.240Z",
+      "id": "fcffbdb6-f3fe-4a71-8a87-b2cb002132b8",
+      "type": 1,
+      "reprompt": 0,
+      "name": "localhost",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://localhost:3000/auth"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "Samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-11-13T20:21:04.783Z",
+          "password": "@C^S20&3L!E31&S"
+        }
+      ],
+      "revisionDate": "2025-11-13T20:21:05.096Z",
+      "creationDate": "2025-11-13T18:55:53.386Z",
+      "id": "f99253ef-b806-47db-ba20-b3940137fb43",
+      "type": 1,
+      "reprompt": 0,
+      "name": "login.coinbase.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://login.coinbase.com/signin?client_id=258660e1-9cfe-4202-9eda-d3beedb3e118&locale=en&oauth_challenge=63ca12f2-9348-41c8-9c0e-f20823efeaaa"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "samwiser63@gmail.coM",
+        "password": "@C^S2O&3L!E31&S",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-02-06T19:07:30.036Z",
+      "creationDate": "2025-02-06T19:07:30.036Z",
+      "id": "9209176a-19fe-47bc-8c5b-b27c013b2ba5",
+      "type": 1,
+      "reprompt": 0,
+      "name": "login.opendns.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://login.opendns.com/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "Useventeen-ensure-subgroup1234#@!",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-11-03T02:27:17.890Z",
+      "creationDate": "2024-11-03T02:27:17.890Z",
+      "id": "feabf31e-4eb7-4dd8-bfaf-b21d002874e7",
+      "type": 1,
+      "reprompt": 0,
+      "name": "lucy-local.local",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://lucy-local.local/ui/sessions/signin"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "root",
+        "password": "code",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2024-02-10T20:29:51.646Z",
+          "password": "Mlight4u@"
+        }
+      ],
+      "revisionDate": "2024-06-08T23:44:07.783Z",
+      "creationDate": "2024-02-10T20:25:04.453Z",
+      "id": "3d3ff7f2-6435-4351-81b4-b11201507a0b",
+      "type": 1,
+      "reprompt": 0,
+      "name": "mail.hostinger.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://mail.hostinger.com/?clearSession=true&_user=reach@pixelimg.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "reach@pixelimgs.com",
+        "password": "Mlight4u@#",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-18T17:39:36.546Z",
+      "creationDate": "2025-12-18T17:39:36.546Z",
+      "id": "44564095-7103-4c4a-8f64-b3b7012307c7",
+      "type": 1,
+      "reprompt": 0,
+      "name": "moneygram.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.moneygram.com/us/en/sign-up"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Sambezaan@gmail.com",
+        "password": "Subtly-accuracy12@#$",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-10-26T14:11:39.395Z",
+          "password": "cannon-stimulus-germless123"
+        },
+        {
+          "lastUsedDate": "2025-10-26T14:08:06.734Z",
+          "password": "cannon-stimulus-germless"
+        },
+        {
+          "lastUsedDate": "2025-10-26T14:04:31.573Z",
+          "password": "code@code"
+        }
+      ],
+      "revisionDate": "2025-12-20T01:24:02.616Z",
+      "creationDate": "2025-10-26T13:57:38.533Z",
+      "id": "f40d2bbf-2bb3-4834-8829-b38200e610ba",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "my.contabo.com",
+      "notes": "Recovery Code: 9c64f62f4d4abfd6\ncode@code\ncode4code",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://my.contabo.com/account/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "cannon-stimulus-germless123U",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-01-11T04:13:15.003Z",
+      "creationDate": "2025-01-11T04:10:39.086Z",
+      "id": "5f9ce9ce-cb18-4fb6-90ef-b2620044d7ef",
+      "type": 1,
+      "reprompt": 0,
+      "name": "myaccount.google.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://myaccount.google.com/?hl=en&utm_source=OGB&utm_medium=act&gar=WzBd"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "lead@afrochat.tech",
+        "password": "imperfect-elastic-unless",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-10-28T22:36:41.953Z",
+      "creationDate": "2024-06-20T03:23:06.513Z",
+      "id": "b49ede52-a079-4fdc-aa77-b1950037c912",
+      "type": 1,
+      "reprompt": 0,
+      "name": "myaccount.google.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://myaccount.google.com/signinoptions/password?continue=https://myaccount.google.com/security?hl%3Den%26utm_source%3DOGB%26utm_medium%3Dact&pli=1&rapt=AEjHL4MnfP0UoeXoNjO8SRh2j54BbpTTh2lCvl6vk7wRrCebcFO_h6wu6YUPx9OnAM_uprfyZt_DScn4TiSg5RZCVnP-L8ce-gEwJUc1Qv1Qugrx40lKTqk"
+          }
+        ],
+        "fido2Credentials": [
+          {
+            "credentialId": "966db89c-b3c6-4c53-9b9b-b466eb1dfb4c",
+            "keyType": "public-key",
+            "keyAlgorithm": "ECDSA",
+            "keyCurve": "P-256",
+            "keyValue": "MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgqT8-naQPO8fG8g1yiH1lJg-MLJKjoG9k05ULXpamPl6hRANCAAT9rjGxNRPKArVhnI0kORs3FNLt8XL2J_t1QyEDBxBm60V93Rf6RO19GVZOZlKbAtd5nq9hl_9J8ch-EEGEcyNq",
+            "rpId": "google.com",
+            "userHandle": "R09PR0xFX0FDQ09VTlQ6MTA4NjkzNTMzMzk2Njk4NDgwNzcw",
+            "userName": "sambezaan@gmail.com",
+            "counter": "0",
+            "rpName": "Google",
+            "userDisplayName": null,
+            "discoverable": "true",
+            "creationDate": "2024-10-28T22:36:41.876Z"
+          }
+        ],
+        "username": "misarojo21@gmail.com",
+        "password": "hypnotism-skid-dad",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-10-28T22:35:29.896Z",
+      "creationDate": "2024-06-20T03:33:06.363Z",
+      "id": "0350e817-9978-4b1d-8553-b195003a8806",
+      "type": 1,
+      "reprompt": 0,
+      "name": "myaccount.google.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://myaccount.google.com/u/1/signinoptions/password?continue=https://myaccount.google.com/u/1/security?hl%3Den%26utm_source%3DOGB%26utm_medium%3Dact&rapt=AEjHL4OfRB-izdUcwsMeAE6lhEiKQYd1bwUYkBgG5MdCpVxLUNyhBH_q7ipWtivOEkAdwaNAFHghT8Ebb7m68CcivYNXjgqUB--JG1CVt491ax_22deljAQ"
+          }
+        ],
+        "fido2Credentials": [
+          {
+            "credentialId": "b402d45c-c7c8-4a96-9886-ee4e3e4d1d9b",
+            "keyType": "public-key",
+            "keyAlgorithm": "ECDSA",
+            "keyCurve": "P-256",
+            "keyValue": "MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQg56k572B-OG7VaH6gWs56FdM19lqXYd0OHlNQpvh04WChRANCAASn6H5z2WvTFQiYEtpswh0FgEDLoMtJ8h7HfCEbYETTPp1PEh0q5gemussMohmq0exalPiOymEY5H7nngBRUDjj",
+            "rpId": "google.com",
+            "userHandle": "R09PR0xFX0FDQ09VTlQ6MTExMDAwMjY4MjIwMjI2MDA4NjYy",
+            "userName": "samwiser63@gmail.com",
+            "counter": "0",
+            "rpName": "Google",
+            "userDisplayName": "Sam Bezaan",
+            "discoverable": "true",
+            "creationDate": "2024-10-28T22:35:29.822Z"
+          }
+        ],
+        "username": "samwiser63@gmail.com",
+        "password": "cleat-uncloak-raging",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-06-05T20:56:53.023Z",
+      "creationDate": "2025-06-05T20:56:53.023Z",
+      "id": "431b8450-4e1c-4874-a8ec-b2f3015936a5",
+      "type": 1,
+      "reprompt": 0,
+      "name": "myaccusourcedirect.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://myaccusourcedirect.com/setup?token=38904fe4e4c7df32ae23bcd933bbde5ed7b4b35cf74e2308f7876c835a8abb9e"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sbezabih",
+        "password": "Bezabihs83@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-11-26T21:36:33.780Z",
+      "creationDate": "2025-11-25T16:41:46.946Z",
+      "id": "e524746a-8f20-4442-baae-b3a0011325d7",
+      "type": 1,
+      "reprompt": 0,
+      "name": "n8n-automation",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://194.163.165.110:5678/setup"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "Cockey-gong-sectional1",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-01-17T21:08:57.730Z",
+      "creationDate": "2025-01-17T21:08:57.730Z",
+      "id": "2adf0046-95ee-46cc-bd89-b268015c87ea",
+      "type": 1,
+      "reprompt": 0,
+      "name": "n1034.meraki.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://n1034.meraki.com/login/local?go=%2Fhome-network-tes%2Fn%2Fy3PgBbsEb%2Fmanage%2Fusers%2Fedit"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "h9A'M%;&s>SW[C/PN^}85.",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-05T16:05:14.743Z",
+      "creationDate": "2023-11-13T17:49:26.316Z",
+      "id": "75d20a3a-419c-4dd2-b82b-b0b90125bb47",
+      "type": 1,
+      "reprompt": 0,
+      "name": "na.account.amazon.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://na.account.amazon.com/ap/forgotpassword?ie=UTF8&clientContext=134-1146904-2882609&openid.pape.max_auth_age=0&enableGlobalAccountCreation=1&openid.identity=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&marketPlaceId=ATVPDKIKX0DER&signedMetricIdentifier=u4L2V%2BFqv7iV9kMlW8N3cKWFBvYzOBLaC6fJq1UyWRQ%3D&language=en_US&pageId=lwa&arb=66600590-72c8-47be-9685-3d40069b59c2&openid.return_to=https%3A%2F%2Fna.account.amazon.com%2Fap%2Foa%3FmarketPlaceId%3DATVPDKIKX0DER%26arb%3Df175d1d7-13a9-41df-b6d1-b0cf86873805%26language%3Den_US&metricIdentifier=amzn1.application.23bb88a3364a4a338d01460521aaccf4&openid.assoc_handle=amzn_lwa_na&openid.mode=checkid_setup&openid.ns.pape=http%3A%2F%2Fspecs.openid.net%2Fextensions%2Fpape%2F1.0&openid.claimed_id=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0%2Fidentifier_select&openid.ns=http%3A%2F%2Fspecs.openid.net%2Fauth%2F2.0"
+          }
+        ],
+        "fido2Credentials": [
+          {
+            "credentialId": "d1776909-8721-42a6-9a36-b7a5180e2cff",
+            "keyType": "public-key",
+            "keyAlgorithm": "ECDSA",
+            "keyCurve": "P-256",
+            "keyValue": "MIGHAgEAMBMGByqGSM49AgEGCCqGSM49AwEHBG0wawIBAQQgAegiqez5iQM5Xg_YhdbKYy4VFV3PyON_bDpXZNVJYw-hRANCAAT3cAree6s-mYZAANr2VKET9Z-usTthVfquNyYlh8Ry8WD46hX3GgyeCLtgh2i2HmfCk5zuf5HhCDY5FLh6N3Nf",
+            "rpId": "amazon.com",
+            "userHandle": "NWJkMTQ3NTFjZDUwMjNmOWUxMTA0MWFkMjQ5MDQ2ODlhMDI1YjZiODEyNzYyNzBmYmI2MWVkOTFmYzIwNjY4OA",
+            "userName": "sambezaan@gmail.com",
+            "counter": "0",
+            "rpName": "Amazon",
+            "userDisplayName": "Samuel Bezabih",
+            "discoverable": "true",
+            "creationDate": "2025-12-05T16:05:15.053Z"
+          }
+        ],
+        "username": "misarojo21@gmail.com",
+        "password": "Lucilu1976",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-13T17:25:38.836Z",
+      "creationDate": "2025-09-13T17:25:38.836Z",
+      "id": "5cf314e5-2174-47e6-b85d-b357011f3216",
+      "type": 1,
+      "reprompt": 0,
+      "name": "namecheap.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.namecheap.com/myaccount/signup/?ReturnUrl=%2f"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "devlinks",
+        "password": "TsCDxB5xhpsZpK",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-11-25T23:52:11.236Z",
+      "creationDate": "2025-11-25T23:50:19.526Z",
+      "id": "5daf077a-4d77-4974-aa96-b3a00188d9c5",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "nginx-proxy-manager",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://194.163.165.110:32766/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "dallying-daffodil-external",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-11-29T05:29:16.566Z",
+      "creationDate": "2025-11-29T05:29:16.566Z",
+      "id": "61788510-0ec7-42d4-b28a-b3a4005a703c",
+      "type": 1,
+      "reprompt": 0,
+      "name": "nginx-proxy-manager.afrochat.site",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://nginx-proxy-manager.afrochat.site/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "dallying-daffodil-external",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-15T14:41:38.900Z",
+      "creationDate": "2025-09-15T14:41:38.900Z",
+      "id": "c3224a7a-12a0-4235-9d0d-b35900f226e9",
+      "type": 1,
+      "reprompt": 0,
+      "name": "npmjs.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.npmjs.com/signup"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "nbdz2fiQU3iTOD",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2023-07-24T17:20:50.533Z",
+      "creationDate": "2023-07-24T17:20:50.533Z",
+      "id": "572aa609-4962-4b26-8ad0-b049011de098",
+      "type": 1,
+      "reprompt": 0,
+      "name": "obitalk.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.obitalk.com/obinet/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "bG673!5XA@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-02-02T21:56:05.813Z",
+      "creationDate": "2025-02-02T21:56:05.813Z",
+      "id": "4e6e7987-498f-4b15-93b9-b27801697a12",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "obsidian.md",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://obsidian.md/auth"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "pushy-goal-recite",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-02-04T20:35:22.020Z",
+      "creationDate": "2025-02-04T20:35:22.020Z",
+      "id": "7e5b9afc-e6e3-459c-bd6c-b27a01534dc1",
+      "type": 1,
+      "reprompt": 0,
+      "name": "ollama.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://ollama.com/signup"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code=dev-coder.proton.me",
+        "password": "perjury-sarcastic-crock",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-02-04T20:35:43.543Z",
+      "creationDate": "2025-02-04T20:35:43.543Z",
+      "id": "ae33ab22-036a-4203-ba7a-b27a015366f9",
+      "type": 1,
+      "reprompt": 0,
+      "name": "ollama.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://ollama.com/signup"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code=dev-coder@proton.me",
+        "password": "perjury-sarcastic-crock",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-06-04T20:42:56.906Z",
+      "creationDate": "2025-06-04T20:42:56.906Z",
+      "id": "b7e9db44-4c75-4be0-baff-b2f2015562d3",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "openwebui.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://openwebui.com/auth?type=signup"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "samwiser63@gmail.com",
+        "password": "of4RERCU3XPPh6",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-20T01:07:29.346Z",
+      "creationDate": "2025-09-19T13:28:58.600Z",
+      "id": "00ebba18-766b-492a-aa8f-b35d00de312e",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "opnsense-firewall",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://192.168.1.1/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "root",
+        "password": "codecode",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-02-18T23:17:35.203Z",
+      "creationDate": "2024-02-18T23:17:35.203Z",
+      "id": "6cf7041e-be32-4261-9cac-b11a017fdbd4",
+      "type": 1,
+      "reprompt": 0,
+      "name": "payonner.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "mBdb#*Xfk-sUCw2",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-06-19T21:35:59.556Z",
+      "creationDate": "2024-06-08T23:46:30.203Z",
+      "id": "f047b284-3937-4e08-8adc-b1890187cd08",
+      "type": 1,
+      "reprompt": 0,
+      "name": "pixelimgs.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://pixelimgs.com/wp-login.php?redirect_to=http%3A%2F%2Fpixelimgs.com%2Fwp-admin%2Fadmin.php%3Fpage%3Dhostinger&reauth=1"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "reach@pixelimgs.com",
+        "password": "Mlight4u@#",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-07-07T20:17:39.620Z",
+      "creationDate": "2024-07-07T20:17:39.620Z",
+      "id": "86354c2f-a14b-4ddf-85f3-b1a6014e70c1",
+      "type": 1,
+      "reprompt": 0,
+      "name": "planet fitness ",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "Mlight4u##",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-13T17:56:00.630Z",
+      "creationDate": "2025-09-13T17:56:00.630Z",
+      "id": "0239a34f-353b-4f91-87c0-b35701278900",
+      "type": 1,
+      "reprompt": 0,
+      "name": "porkbun.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://porkbun.com/account/create"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "j8E2cW0bGTT5Rb",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-02T16:01:12.150Z",
+      "creationDate": "2025-11-29T05:45:46.936Z",
+      "id": "106f685a-6a61-4dce-b7b2-b3a4005ef8d2",
+      "type": 1,
+      "reprompt": 0,
+      "name": "portainer-io.afrochat",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://portainer-io.afrochat.site/#!/auth"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin",
+        "password": "sly-civic-voice",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-11-21T16:54:44.800Z",
+      "creationDate": "2025-11-18T18:04:34.626Z",
+      "id": "5d14f73e-83b1-4ed1-9cea-b3990129e357",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Portainer.io",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://194.163.165.110:9443/#!/init/admin"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin",
+        "password": "sly-civic-voice",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2024-11-09T17:44:53.709Z",
+          "password": "code-dev-coder@proton.me"
+        }
+      ],
+      "revisionDate": "2024-11-09T17:44:53.840Z",
+      "creationDate": "2024-11-09T17:44:05.620Z",
+      "id": "a71df053-36c8-4784-93ed-b22301244318",
+      "type": 1,
+      "reprompt": 0,
+      "name": "portal.azure.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://portal.azure.com/#home"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "prankish-raft-angles",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-11-03T17:53:47.826Z",
+      "creationDate": "2024-11-03T17:53:47.826Z",
+      "id": "fcdb94f6-091a-4158-99a0-b21d0126ed5e",
+      "type": 1,
+      "reprompt": 0,
+      "name": "portal.azure.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://portal.azure.com/#view/Microsoft_AAD_UsersAndTenants/CreateUser.ReactView"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "codedev",
+        "password": "Rupo940478",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-01-13T00:17:57.913Z",
+          "password": "Jaro7363"
+        },
+        {
+          "lastUsedDate": "2025-01-13T00:06:13.876Z",
+          "password": "2ksAerEQELb7dH"
+        }
+      ],
+      "revisionDate": "2025-01-17T23:00:34.590Z",
+      "creationDate": "2025-01-12T23:54:59.463Z",
+      "id": "a2fabf47-1f86-4a70-92f5-b263018a21d2",
+      "type": 1,
+      "reprompt": 0,
+      "name": "portal.azure.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://portal.azure.com/?feature.msaljs=true#view/Microsoft_AAD_IAM/UserCreateBlade/b2cEnabled~/true/ciamEnabled~/false/initialMode~/2"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "lead@sambezaan.tech",
+        "password": "Saqu4KXBxu3R4R",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-01-11T03:47:39.723Z",
+      "creationDate": "2025-01-11T03:47:39.723Z",
+      "id": "bc90c540-e1c6-49b0-8368-b262003e877e",
+      "type": 1,
+      "reprompt": 0,
+      "name": "portal.azure.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://portal.azure.com/#view/Microsoft_AAD_UsersAndTenants/CreateUser.ReactView"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Team-Members",
+        "password": "0h5tMyaf4eUKfU",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-10-28T22:23:51.360Z",
+      "creationDate": "2024-10-28T22:23:51.360Z",
+      "id": "c5f6f908-1e00-4174-807f-b217017119e3",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Proxmox Server ",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://192.168.1.10:8006/#v1:0:=node%2Fsamnetwork:3:=jsconsole:6:::7:4:"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "root",
+        "password": "codecode",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-11-30T15:13:11.656Z",
+      "creationDate": "2025-11-29T05:43:11.373Z",
+      "id": "18c02d02-2c50-4f48-ac7d-b3a4005e4286",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "proxmox-ve.afrochat.site",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "http://proxmox-ve.afrochat.site/#v1:0:18:4:::::::"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "root",
+        "password": "code@code",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-01T16:30:41.270Z",
+      "creationDate": "2025-11-30T15:28:12.536Z",
+      "id": "ca65b1be-f386-4be6-9b82-b3a500fef0b4",
+      "type": 1,
+      "reprompt": 0,
+      "name": "proxmox-ve.afrochat.site",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://proxmox-ve.afrochat.site/#v1:0:18:4:11::::::14"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Stable-Proxmox",
+        "password": "code@code",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-01T16:28:24.290Z",
+      "creationDate": "2025-12-01T16:28:24.290Z",
+      "id": "758514f0-60a4-47b8-b242-b3a6010f793a",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "proxmox-ve.afrochat.site",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "Stable-Proxmox",
+        "password": "code@code",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-11-18T18:06:35.773Z",
+      "creationDate": "2025-10-26T16:21:10.760Z",
+      "id": "84acd895-2a61-4727-8bc2-b382010d7d2e",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Proxmox.io",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://194.163.165.110:8006/#v1:0:18:4:::::::"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "root",
+        "password": "code@code",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-07-02T16:56:23.270Z",
+      "creationDate": "2024-06-29T22:24:19.613Z",
+      "id": "b7cd683d-e447-4a14-a4f2-b19e01713afe",
+      "type": 1,
+      "reprompt": 0,
+      "name": "pyramid",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://careers-pgh.icims.com/jobs/42597/bellperson---shuttle-driver---part-time/candidate?from=login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "HR^sUZH!U$5LXa",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-08-16T18:59:12.086Z",
+      "creationDate": "2025-08-16T18:59:12.086Z",
+      "id": "eb671fc0-ed4a-4240-b765-b33b0138e41e",
+      "type": 1,
+      "reprompt": 0,
+      "name": "reddit.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.reddit.com/login/?rdt=59374"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Rojomisa",
+        "password": "Samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-10-31T18:37:33.516Z",
+      "creationDate": "2025-10-31T18:37:33.516Z",
+      "id": "eeeb04fb-8388-4e2e-81da-b3870132f25b",
+      "folderId": "b6fb05c8-fa87-4a78-9d37-b387011868ea",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Robinhood ",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "Lucilu1976@#$",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-11-13T18:37:49.133Z",
+      "creationDate": "2025-11-13T18:37:49.133Z",
+      "id": "9b176cd2-db44-455f-9606-b394013304a7",
+      "type": 1,
+      "reprompt": 0,
+      "name": "robinhood.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://robinhood.com/login/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "Lucilu1976@#$",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-08T02:00:24.270Z",
+      "creationDate": "2025-12-08T02:00:24.270Z",
+      "id": "66da5e10-1404-49eb-acdd-b3ad002111f2",
+      "folderId": "094f4c04-6c45-45b0-927d-b26900222231",
+      "type": 1,
+      "reprompt": 0,
+      "name": "sambezaan.blog",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://sambezaan.blog/wp-admin/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin",
+        "password": "3Zm361gqErp2daht3vCr",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-03T00:41:00.033Z",
+      "creationDate": "2025-12-03T00:41:00.033Z",
+      "id": "9ba899be-f2c3-46d1-9f9a-b3a8000b42db",
+      "type": 1,
+      "reprompt": 0,
+      "name": "sambezaan.blog",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://sambezaan.blog/wp-login.php"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "Codecode11@@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-01-17T23:57:32.530Z",
+          "password": "Samwiser83"
+        }
+      ],
+      "revisionDate": "2025-01-17T23:57:32.750Z",
+      "creationDate": "2025-01-17T23:55:53.646Z",
+      "id": "64c8e68b-823f-4f2b-bb44-b268018a6150",
+      "type": 1,
+      "reprompt": 0,
+      "name": "sso.godaddy.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://sso.godaddy.com/?realm=idp&app=cart&path=%2Fcheckoutapi%2Fv1%2Fredirects%2Flogin"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "13696469",
+        "password": "avid-ashamed-duckbill",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-08T01:06:19.986Z",
+      "creationDate": "2025-12-07T19:57:15.856Z",
+      "id": "df8073de-a1c4-415f-bcff-b3ac0148d6a8",
+      "type": 1,
+      "reprompt": 0,
+      "name": "stable-cloud",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://194.163.165.110:8443/admin/user/creation"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "stable-cloud",
+        "password": "marbled-anymore-trunks",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-12-08T01:07:08.073Z",
+      "creationDate": "2025-12-08T01:07:08.073Z",
+      "id": "44fcb471-6a0a-47e9-92c8-b3ad00127067",
+      "type": 1,
+      "reprompt": 0,
+      "name": "stable-cloud.afrochat.site",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://stable-cloud.afrochat.site/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "stable-cloud",
+        "password": "marbled-anymore-trunks",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-12-06T14:58:47.463Z",
+      "creationDate": "2024-12-06T14:58:47.463Z",
+      "id": "378fb892-5cdc-4457-abdc-b23e00f6dc68",
+      "type": 1,
+      "reprompt": 0,
+      "name": "support.broadcom.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://support.broadcom.com/web/ecx/home"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Misarojo21@gmail.com",
+        "password": "Samwiser8363@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-11-15T16:53:59.066Z",
+      "creationDate": "2024-11-15T16:53:59.066Z",
+      "id": "48f62169-ae1c-4f68-a2c1-b22901167fca",
+      "type": 1,
+      "reprompt": 0,
+      "name": "swappa.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://swappa.com/registration/reset/NDAzMTM0OA:1tBzYJ:DcX9eRdH0PNquHfSn9Jlc5J7x7u2SpXag7dTMqEkiWY/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Misarojo21@gmail.com",
+        "password": "granddad-graded-udder",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-10-31T17:01:53.410Z",
+      "creationDate": "2025-08-25T23:58:10.553Z",
+      "id": "ea7c61fb-e6f3-4204-9950-b344018b01c2",
+      "folderId": "b6fb05c8-fa87-4a78-9d37-b387011868ea",
+      "type": 1,
+      "reprompt": 0,
+      "name": "sws-gateway-nr.schwab.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://sws-gateway-nr.schwab.com/ui/host/#/login-one-step"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "samwiser83",
+        "password": "triage-salsa-jailhouse1",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-06-18T21:45:40.960Z",
+      "creationDate": "2024-06-18T21:45:40.960Z",
+      "id": "11289b5c-4014-4576-b3a9-b19301669dd2",
+      "type": 1,
+      "reprompt": 0,
+      "name": "thrivethemes.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://thrivethemes.com/members/login/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "misarojo2121",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2023-09-25T23:07:55.340Z",
+      "creationDate": "2023-09-25T23:07:55.340Z",
+      "id": "e9974624-5d9b-4ec8-b3ed-b088017d34b4",
+      "type": 1,
+      "reprompt": 0,
+      "name": "udemy.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.udemy.com/join/login-popup/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "Samwiser6383",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2026-01-12T23:18:45.200Z",
+      "creationDate": "2026-01-12T23:18:45.200Z",
+      "id": "791980fe-26c8-4d88-bfe1-b3d001802ddb",
+      "type": 1,
+      "reprompt": 0,
+      "name": "vault.afrochat.site",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://vault.afrochat.site/#/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "code-dev-coder@proton.me",
+        "password": "pullthem2256enter95together",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-10-31T17:04:18.110Z",
+      "creationDate": "2024-02-11T02:38:18.076Z",
+      "id": "689a5e8b-ceb3-4e31-aefb-b113002b7a90",
+      "folderId": "b6fb05c8-fa87-4a78-9d37-b387011868ea",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Venmo",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "Mlight4u@$@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-10-31T17:01:39.180Z",
+      "creationDate": "2025-03-06T14:41:14.513Z",
+      "id": "08011b87-5f28-4aa2-b200-b29800f20a54",
+      "folderId": "b6fb05c8-fa87-4a78-9d37-b387011868ea",
+      "type": 1,
+      "reprompt": 0,
+      "name": "verified.capitalone.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://verified.capitalone.com/auth/signin"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "Samwiser",
+        "password": "Lucilu1976",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-05-20T20:00:53.443Z",
+      "creationDate": "2025-05-20T20:00:53.443Z",
+      "id": "5455fbc9-279f-4117-a21d-b2e30149d5a3",
+      "type": 1,
+      "reprompt": 0,
+      "name": "volgistics.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.volgistics.com/vicnet/5039/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "MFRELQZjq4q5iLr",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-21T16:38:01.670Z",
+      "creationDate": "2025-09-21T16:36:32.153Z",
+      "id": "1d912a5b-ab79-4672-bbe3-b35f0111b4f1",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Wazuh-Security",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://192.168.1.248/app/login?nextUrl=%2F"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin",
+        "password": "4sFmRXhtkA4OBr.",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-09-21T16:44:59.490Z",
+      "creationDate": "2025-09-21T16:44:32.580Z",
+      "id": "54512e5e-751c-44ca-95f5-b35f0113e7f1",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Wazuh-Security ",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://192.168.1.11/app/login?nextUrl=%2F"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "admin",
+        "password": "4sFmRXhtkA4OBr.",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-10-31T17:05:01.490Z",
+      "creationDate": "2025-03-07T20:30:09.506Z",
+      "id": "47f9361f-c522-40e2-9973-b2990151df86",
+      "folderId": "b6fb05c8-fa87-4a78-9d37-b387011868ea",
+      "type": 1,
+      "reprompt": 0,
+      "name": "Webul Investing ",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "Ceq1kv3KIrD!ntA",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-08-28T18:06:50.240Z",
+      "creationDate": "2024-08-28T18:06:50.240Z",
+      "id": "db0ba64f-1cff-4e45-96fa-b1da012a8242",
+      "type": 1,
+      "reprompt": 0,
+      "name": "wise",
+      "notes": "1983",
+      "key": "2.6sFDfN5s/jh6f22RlqJ02g==|OvpOWCiySLa1Eu4e1CZ6R8EJ7YRwjZlQUDGThZFd0VhXnqWOsqH0um47HNY/n7EAN+nmAExVI6s8qskFZXYg/s2eBbk/Zk8g6m6WPnwUhDU=|KbZkZFJSCxRqIpXzwmvxxtmuUjpjdcJkEabAuQRH7DI=",
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "wise.com"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "Samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2025-04-29T04:26:40.306Z",
+      "creationDate": "2025-04-29T04:26:40.306Z",
+      "id": "29b99314-a802-4433-8ec3-b2ce00493e5d",
+      "type": 1,
+      "reprompt": 0,
+      "name": "worldofbooks.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.worldofbooks.com/account/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "Samwiser8363",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-02-20T19:35:37.046Z",
+      "creationDate": "2024-02-20T19:35:37.046Z",
+      "id": "f9d35229-8b81-4c83-a643-b11c0142e49d",
+      "type": 1,
+      "reprompt": 0,
+      "name": "www.hctra.org",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.hctra.org/AccountOverview"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo",
+        "password": "rojomisa1212",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2023-11-27T23:35:28.173Z",
+      "creationDate": "2023-11-27T23:35:28.173Z",
+      "id": "4c103043-d554-4116-8172-b0c70184c537",
+      "type": 1,
+      "reprompt": 0,
+      "name": "www.icloud.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.icloud.com/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "Mlight4u",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2024-07-04T04:09:59.570Z",
+      "creationDate": "2024-06-17T23:19:43.660Z",
+      "id": "41de5677-a634-429e-a65a-b1920180725d",
+      "type": 1,
+      "reprompt": 0,
+      "name": "www.instagram.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.instagram.com/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "pixelimgs ",
+        "password": "smoky-tamer-issue",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-12-19T19:24:34.777Z",
+          "password": "4NHg0Fc2UWPbYM"
+        }
+      ],
+      "revisionDate": "2025-12-19T19:24:34.723Z",
+      "creationDate": "2024-11-03T16:42:38.923Z",
+      "id": "7411cc7f-31e9-4084-af93-b21d011362c0",
+      "folderId": "b6fb05c8-fa87-4a78-9d37-b387011868ea",
+      "type": 1,
+      "reprompt": 0,
+      "name": "www.paypal.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.paypal.com/mep/dashboard"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "sambezaan@gmail.com",
+        "password": "M5unchkin-handball##",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2024-06-20T04:15:23.817Z",
+          "password": "misarojo21"
+        },
+        {
+          "lastUsedDate": "2024-06-20T04:14:38.326Z",
+          "password": "reprogram-washcloth-suffice"
+        }
+      ],
+      "revisionDate": "2024-06-20T04:15:24.466Z",
+      "creationDate": "2024-06-20T04:04:44.830Z",
+      "id": "a383387d-8d21-4dbf-a567-b195004338ca",
+      "type": 1,
+      "reprompt": 0,
+      "name": "www.pinterest.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.pinterest.com/settings/account-settings/"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "samwiser63@gmail.com",
+        "password": "reprogram-washcloth-suffice",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2024-06-07T01:10:51.321Z",
+          "password": "Samwiser8363@"
+        }
+      ],
+      "revisionDate": "2024-07-07T01:45:39.073Z",
+      "creationDate": "2024-06-07T00:55:31.300Z",
+      "id": "7e66352a-9858-46f7-af85-b188000f3fdf",
+      "type": 1,
+      "reprompt": 0,
+      "name": "www.taskrabbit.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.taskrabbit.com/login"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "misarojo21@gmail.com",
+        "password": "Samwiser8363@@",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2024-06-12T15:01:13.509Z",
+          "password": "Lucilu1976@#"
+        }
+      ],
+      "revisionDate": "2025-10-31T17:04:47.686Z",
+      "creationDate": "2024-01-06T00:32:19.373Z",
+      "id": "efaa53dd-b646-4560-9824-b0ef0008e0b4",
+      "folderId": "b6fb05c8-fa87-4a78-9d37-b387011868ea",
+      "type": 1,
+      "reprompt": 0,
+      "name": "www.toyotafinancial.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.toyotafinancial.com/dss/register"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "SamSienna",
+        "password": "Lucilu1976@@#",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [],
+      "revisionDate": "2023-11-26T14:11:30.480Z",
+      "creationDate": "2023-11-26T14:11:30.480Z",
+      "id": "22ffdc75-ad9c-49ad-97b5-b0c600e9dfaa",
+      "type": 1,
+      "reprompt": 0,
+      "name": "www.walmart.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.walmart.com/?action=SignIn&rm=true"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "samwiser63@gmail.com",
+        "password": "Lucilu1976",
+        "totp": null
+      },
+      "collectionIds": null
+    },
+    {
+      "passwordHistory": [
+        {
+          "lastUsedDate": "2025-05-05T11:34:43.627Z",
+          "password": "Samwiser83$"
+        }
+      ],
+      "revisionDate": "2025-05-05T11:34:45.546Z",
+      "creationDate": "2023-07-19T00:15:06.790Z",
+      "id": "9411ba72-c71c-4490-b392-b044000426ff",
+      "folderId": "56d0f1e4-ae9e-4da1-b498-b26200407fa4",
+      "type": 1,
+      "reprompt": 0,
+      "name": "www.workintexas.com",
+      "notes": null,
+      "favorite": false,
+      "fields": [],
+      "login": {
+        "uris": [
+          {
+            "uri": "https://www.workintexas.com/vosnet/loginintro.aspx"
+          }
+        ],
+        "fido2Credentials": [],
+        "username": "SAMIAM63",
+        "password": "Samwiser83$$$@@",
+        "totp": null
+      },
+      "collectionIds": null
+    }
+  ]
+}
